@@ -37,7 +37,7 @@ A service can generate alerts, log data, support user interfaces (UIs), handle u
 
 > **User Profile Microservice**
 
-This microservice contains the functionalities that are related to renting products,User login.
+This microservice contains the functionalities that are related to user registration and also validations are been added such as generating a secret token using JWT.
 
 The database used for this login is SQL and profile is MONGODB.
 
@@ -64,8 +64,8 @@ The database used for this Microservice is REDDIS and for the usage of multiple 
 
 > **Authentication Microservice**
 
-This microservice is used for a particular user to register and also validations are been added such as generating a secret token using JWT.
+This microservice is used for a particular user to login and check with the token generated .
 
 This token is used for validation when a particular user logs in.
 
-The  database used in the microservice is MONGODB.
+The  database used in the microservice is SQL.
