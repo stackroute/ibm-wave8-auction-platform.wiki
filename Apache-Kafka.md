@@ -41,12 +41,16 @@ Kafka comes with a command line client that will take input from a file or from 
 
 Run the producer and then type a few messages into the console to send to the server.
 > bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
+
+
 This is a message
 This is another message
 
 
 Kafka also has a command line consumer that will dump out messages to standard output.
 > bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
+
+
 This is a message
 This is another message
 
