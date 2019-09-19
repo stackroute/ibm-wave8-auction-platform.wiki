@@ -21,6 +21,7 @@ _**Sealed first price Auction**_, also known as a first-price sealed-bid auction
 
 _**Vickery Auction**_, also known as a sealed-bid second-price auction. This is identical to the sealed first-price auction except that the winning bidder pays the second-highest bid rather than his or her own. Vickrey auctions are extremely important in auction theory, and commonly used in automated contexts such as real-time bidding for online advertising, but rarely in non-automated contexts.
 
-**What set's us apart??.**
+**What set's us apart??**
 
-Typically, Auction platforms only support selling and buying of items. E-auction platform provides the user to give their products for renting. The platform mainly targets the audiences that want to generate revenue of the their ideal products. 
+Typically, Auction platforms only support selling and buying of items. E-auction platform provides the user to give their products for renting. The platform mainly targets the audiences that want to generate revenue of the their ideal products. A user can post their product  on the website and anybody with the interest to buy the product starts bidding for the product. The platform then considers all the aspects like duration, amount per day and suggest the user the most profitable bid.
+
