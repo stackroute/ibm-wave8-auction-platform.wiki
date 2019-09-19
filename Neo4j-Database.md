@@ -1,3 +1,5 @@
+
+***
 **What is Neo4j**
 
 Neo4j is a NoSQL database. 
@@ -72,7 +74,7 @@ _sudo service neo4j restart_
 
 7. Now access neo4j using below URL
 
-**http://localhost:7474/browser/**
+> **http://localhost:7474/browser/**
 
 
  
