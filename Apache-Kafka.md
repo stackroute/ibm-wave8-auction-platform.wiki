@@ -1,4 +1,5 @@
 ****What is Apache Kafka****
+
 Apache kafka is a distributed streaming platform.
 
 
