@@ -20,3 +20,7 @@ _**Dutch Auction**_, also known as an open descending price auction. In the trad
 _**Sealed first price Auction**_, also known as a first-price sealed-bid auction (FPSB). In this type of auction all bidders simultaneously submit sealed bids so that no bidder knows the bid of any other participant. The highest bidder pays the price they submitted. This type of auction is distinct from the English auction, in that bidders can only submit one bid each. Furthermore, as bidders cannot see the bids of other participants they cannot adjust their own bids accordingly. From the theoretical perspective, this kind of bid process has been argued to be strategically equivalent to the Dutch auction.
 
 _**Vickery Auction**_, also known as a sealed-bid second-price auction. This is identical to the sealed first-price auction except that the winning bidder pays the second-highest bid rather than his or her own. Vickrey auctions are extremely important in auction theory, and commonly used in automated contexts such as real-time bidding for online advertising, but rarely in non-automated contexts.
+
+**What set's us apart??.**
+
+Typically, Auction platforms only support selling and buying of items. E-auction platform provides the user to give their products for renting. The platform mainly targets the audiences that want to generate revenue of the their ideal products. 
