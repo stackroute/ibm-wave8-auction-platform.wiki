@@ -16,7 +16,7 @@ Microservices are small applications that your development teams create independ
 
 This helps them come work faster, with lower costs and fewer bugs.
 
-**How microservices work **   
+****How microservices work **   **
 
     
 In microservice architecture, an application is divided into services. 
