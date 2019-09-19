@@ -1,6 +1,7 @@
 ****What is Apache Kafka****
 Apache kafka is a distributed streaming platform.
 
+
 A streaming platform has three key capabilities:
 
 * Publish and subscribe to streams of records, similar to a message queue or enterprise messaging system.
@@ -17,4 +18,5 @@ Kafka has four core API's:
 In Kafka the communication between the clients and the servers is done with a simple, high-performance, language agnostic TCP protocol. This protocol is versioned and maintains backwards compatibility with older version. We provide a Java client for Kafka, but clients are available in many languages.
 
 
-
+In order to start with Apache kafka, first we must download it. You can download it from the link below:
+> https://www.apache.org/dyn/closer.cgi?path=/kafka/2.3.0/kafka_2.12-2.3.0.tgz
