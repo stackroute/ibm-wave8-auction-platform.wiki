@@ -20,3 +20,10 @@ In Kafka the communication between the clients and the servers is done with a si
 
 In order to start with Apache kafka, first we must download it. You can download it from the link below:
 > https://www.apache.org/dyn/closer.cgi?path=/kafka/2.3.0/kafka_2.12-2.3.0.tgz
+
+Kafka uses ZooKeeper so you need to first start a ZooKeeper server if you don't already have one. You can use the convenience script packaged with kafka to get a quick-and-dirty single-node ZooKeeper instance.You can run the following command to start the ZooKeeper:
+>  bin/zookeeper-server-start.sh config/zookeeper.properties
+
+Now start the Kafka server:
+> bin/kafka-server-start.sh config/server.properties
+
