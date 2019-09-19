@@ -43,8 +43,10 @@ Run the producer and then type a few messages into the console to send to the se
 > bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
 
 
-This is a message
-This is another message
+_This is a message_
+_This is another message_
+***
+
 
 
 Kafka also has a command line consumer that will dump out messages to standard output.
