@@ -116,7 +116,7 @@ Whenever some server sends messages to the channel “/chat”, all clients that
 
 That's it. 
 
-Quick Steps:
+**Quick Steps:**
 i)Run the Spring Boot & Angular application. 
 ii)Go to the bidding page and start putting your bids.
 iii)The Bid amount and number of days are updated in real-time for all user who views the same bid product.
