@@ -138,8 +138,8 @@ _For Front-end i.e in our Angular application, we need to install some dependenc
 That's it. 
 
 **Quick Steps:**
-1. i)Run the Spring Boot & Angular application. 
-1. ii)Go to the bidding page and start putting your bids.
-1. iii)The Bid amount and number of days are updated in real-time for all user who views the same bid product.
+1. Run the Spring Boot & Angular application. 
+1. Go to the bidding page and start putting your bids.
+1. The Bid amount and number of days are updated in real-time for all user who views the same bid product.
 
 **Happy Bidding**
