@@ -65,6 +65,7 @@ For Front-end i.e in our Angular application, we need to install some dependenci
 **npm i net -S**
 
 2) **app.component.ts**
+
  `import { Component } from '@angular/core';
 import * as Stomp from 'stompjs';
 import * as SockJS from 'sockjs-client';
@@ -103,7 +104,7 @@ export class AppComponent {
     $('#input').val('');
   }
 
-} `
+}`
 
 3) So, in the **initializeWebSocketConnection()** method we define **let ws = new SockJS(this.serverUrl)**. And our serverUrl is **http://localhost:8080/socket**. So, this is the endpoint that we added in the registerStompEndpoints() method in the server code.
 After that we told our stompClient to subscribe to the “/chat” channel, that is defined in the WebSocketConfiguration class in Java application.
