@@ -59,10 +59,10 @@ For Front-end i.e in our Angular application, we need to install some dependenci
 
 1) Inside the project we have to install tree libraries with commands:
 
-**npm install stompjs;**
-**npm install sockjs-client**
-**npm install jquery** (just to quickly access the DOM elements)**
-**npm i net -S**
+**1) npm install stompjs;**
+**2) npm install sockjs-client**
+**3) npm install jquery** (just to quickly access the DOM elements)**
+**4) npm i net -S**
 
 2) **app.component.ts**
 
