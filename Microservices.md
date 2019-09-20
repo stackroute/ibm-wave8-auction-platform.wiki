@@ -37,7 +37,7 @@ A service can generate alerts, log data, support user interfaces (UIs), handle u
 
 > **User Profile Microservice**
 
-This microservice contains the functionalities that are related to user registration and also validations are been added such as generating a secret token using JWT.
+This microservice contains the functionalities that are related to user registration is done.
 
 The database used for this login is SQL and profile is MONGODB.
 
