@@ -23,7 +23,7 @@ Interfaces
      The event sent by the WebSocket object when a message is 
      received from the server.
 
-* **Get Started with Web Socket in Spring Boot Application:**
+**Get Started with Web Socket in Spring Boot Application:**
 
 1) First of all, we will set up Java project for this.
  The pom.xml file will contain just two dependencies we need at the moment.
