@@ -11,12 +11,14 @@ Along with the upgrade request header, the handshake request includes a 64-bit S
  This header exchange prevents a caching proxy from resending previous WebSocket exchanges.
 
 Interfaces
-**1)WebSocket**
-The primary interface for connecting to a WebSocket server and then sending and receiving data on the connection.
-**2)CloseEvent**
-The event sent by the WebSocket object when the connection closes.
-**3)MessageEvent**
-The event sent by the WebSocket object when a message is received from the server.
+* **WebSocket**
+* The primary interface for connecting to a WebSocket server and then sending and receiving data on the connection.
+
+* **CloseEvent**
+* The event sent by the WebSocket object when the connection closes.
+
+* **MessageEvent**
+* The event sent by the WebSocket object when a message is received from the server.
 
 **Get Started with Web Socket in Spring Boot Application:**
 
