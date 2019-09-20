@@ -17,7 +17,7 @@ We just included **spring-boot-starter-web and spring-boot-starter-websocket** i
 
 2)Next step is to configure WebSockets. Create class **WebSocketConfiguration** where we will put all settings we need to start with sockets.
 
-`@Configuration
+` @Configuration
 @EnableWebSocketMessageBroker
 public class WebSocketConfiguration extends AbstractWebSocketMessageBrokerConfigurer{
     @Override
@@ -32,7 +32,7 @@ public class WebSocketConfiguration extends AbstractWebSocketMessageBrokerConfig
         registry.setApplicationDestinationPrefixes("/app")
                 .enableSimpleBroker("/chat");
     }
-}`
+} `
 
 Here we define the endpoint, that our clients will use to connect to the server. So, the URL for connection will be http://localhost:8080/socket/.
 
@@ -44,7 +44,7 @@ We allow the server to receive requests from any origin. For that we will use no
                 .enableSimpleBroker("/chat");
     }`
 
-when our client will send message through socket, the URL to send will look approximately like this: http://localhost:8080/app/…/…
+when our client will send message through the socket, the URL to send will look approximately like this: http://localhost:8080/app/…/…
 
 Important: For now we will have just one subscription — /chat. So clients will subscribe to this subscription and will wait from messages from the server.
 
@@ -53,15 +53,16 @@ Important: For now we will have just one subscription — /chat. So clients will
 The same as** @RequestMapping **for RestController we need to use** @MessageMapping** for websockets.
 So, here we set up **@MessageMapping(“/send/message”)**, and once this URL will be triggered, we will simply send message to all clients subscribed to **/chat subscription**.
 
-Thats it for backend.
+Thats it for the backend.
 
-For Front-end i.e in our Angular Application, we need to install some dependencies.
+For Front-end i.e in our Angular application, we need to install some dependencies.
 
 1) Inside the project we have to install tree libraries with commands:
 
 **npm install stompjs;**
 **npm install sockjs-client**
-**npm install jquery** (just to quickly access the DOM elements)
+**npm install jquery** (just to quickly access the DOM elements)**
+**npm i net -S**
 
 2) **app.component.ts**
  `import { Component } from '@angular/core';
@@ -102,9 +103,22 @@ export class AppComponent {
     $('#input').val('');
   }
 
-}`
+} `
 
-3) So, in the initializeWebSocketConnection() method we define let ws = new SockJS(this.serverUrl). And our serverUrl is http://localhost:8080/socket. So, this is the endpoint that we added in the registerStompEndpoints() method in the server code.
+3) So, in the **initializeWebSocketConnection()** method we define **let ws = new SockJS(this.serverUrl)**. And our serverUrl is **http://localhost:8080/socket**. So, this is the endpoint that we added in the registerStompEndpoints() method in the server code.
 After that we told our stompClient to subscribe to the “/chat” channel, that is defined in the WebSocketConfiguration class in Java application.
 
-4)
+Whenever some server sends messages to the channel “/chat”, all clients that are currently subscribed to it — will receive those messages.
+
+4) Next important element is **sendMessage(message) **method in **app.component.ts**. Here we simply take the message submitted from the input in HTML file, and with the help of **stompClient** , We send this message to the “/app/send/message” route defined in the WebSocketController in Java as a value of @MessageMapping in onReceivedMessage method.
+
+5) Whenever the client sends message to **“/app/send/message”** → this message at the same time is sent to all clients subscribed to the **“/chat” channel**.
+
+That's it. 
+
+Quick Steps:
+i)Run the Spring Boot & Angular application. 
+ii)Go to the bidding page and start putting your bids.
+iii)The Bid amount and number of days are updated in real-time for all user who views the same bid product.
+
+**Happy Bidding**
